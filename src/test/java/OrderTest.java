@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class OrderTest {
 
-    private final WebDriver driver = new ChromeDriver();;
+    private final WebDriver driver = new ChromeDriver();
     private final MainPage mainPage = new MainPage(driver);
     private final OrderPage orderPage = new OrderPage(driver);
 
@@ -43,7 +43,7 @@ public class OrderTest {
         // Подтверждаем заказ
         orderPage.confirmOrder();
         // Проверяем успешное создание заказа
-        assertTrue(orderPage.isSuccessModalDisplayed(), "Заказ успешно оформлен");
+        assertTrue(orderPage.isSuccessModalDisplayed(), "Должно отображаться модальное окно успешного заказа");
     }
 
     private static Stream<Arguments> orderDataProvider() {
